@@ -4,6 +4,11 @@ weight: 10
 
 
 subprojects:
+- title: "P-PatchDiff: Progressive patch diffusion models for low-light image enhancement"
+  img: "subtopics/PPatchDiff.png"
+  url: "https://link.springer.com/article/10.1007/s11263-026-02995-w"
+  abstract: "Recent advancements in low-light image enhancement have leveraged diffusion models for their strong ability to generate perceptually realistic images. Patch diffusion models further offer a promising solution to size-agnostic image restoration while improving efficiency. However, existing methods typically rely on small, fixed patches (e.g., 64 x 64) that cannot capture image-level brightness context, whereas enlarging the receptive field improves brightness and colour estimation but substantially increases computational cost. To address these limitations, we propose P-PatchDiff, a scalable progressive patch diffusion framework for low-light image enhancement that dynamically adjusts patch size throughout the denoising process, enabling a gradual shift from local to global views. A Multi-Patch Alignment strategy is also introduced to normalise features across varying patch scales. We demonstrate that P-PatchDiff effectively enhances images ranging from 400x600 to 4K and is 80 faster than existing patch diffusion models while using less than 9GB of memory."
+
 - title: "Exploring Multi-Feature Relationship in Retinex Decomposition for Low-Light Image Enhancement" 
   img: "subtopics/Exploring Multi-Feature Relationship.png" 
   url: "https://ieeexplore.ieee.org/abstract/document/11125898"

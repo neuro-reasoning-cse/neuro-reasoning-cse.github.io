@@ -8,6 +8,10 @@ project:
   icon: "topics/image-gen.png" 
   slug: "image-gen-enh"
 
+- title: "Scene Segmentation"
+  icon: "topics/scene-seg.png"
+  slug: "scene-seg"
+
 - title: "Action Recognition" 
   icon: "topics/act-reg.png" 
   slug: "act-recognition"

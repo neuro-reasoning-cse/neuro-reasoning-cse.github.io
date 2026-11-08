@@ -4,6 +4,11 @@ weight: 10
 
 
 subprojects:
+- title: "RLU: Mitigating bias in dermatological disease diagnosis via robust bias-opposing learning-by-unlearning"
+  img: "subtopics/RLU.png"
+  url: "https://www.sciencedirect.com/science/article/pii/S0031320326016249"
+  abstract: "Ensuring group fairness in deep learning models is essential. However, medical imaging models often exhibit performance disparities acrossdemographic groups, raising concerns about their reliability and trustworthiness. We propose RLU, a medical image-oriented post-hoc bias mitigation framework that reducesunfair model behaviour without sensitive-attribute supervision or architectural modification. RLU uses minimal Projected Gradient Descent perturbations as biasexposing probes of locally shortcut-sensitive decision directions. These perturbation-derived samples are then used in a gradient-ascent machine unlearning objective to attenuate potentially spurious model sensitivity, while supervised retention on clean samples preserves diagnostic utility. Experiments on three dermatological disease datasets and two model architectures show that RLU achieves a favourable fairness–utility–efficiencytrade-off, with a median improvement of 100.8% in the fairness–utility trade-off and reductions of up to 98% in training time and 80% in memory cost." 
+
 - title: "SynerGuard: A Robust Framework for Point Cloud Classification via Local Geometry and Spatial Topology" 
   img: "subtopics/SynerGuard.png" 
   url: "https://ieeexplore.ieee.org/document/11127583"

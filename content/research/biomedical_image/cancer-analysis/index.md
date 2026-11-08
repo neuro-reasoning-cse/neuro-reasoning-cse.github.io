@@ -4,6 +4,11 @@ weight: 10
 
 
 subprojects:
+- title: "Flexible and scalable federated learning with deep feature prompts for digital pathology"
+  img: "subtopics/cancer federal learning.png"
+  url: "https://www.nature.com/articles/s41746-026-02710-6"
+  abstract: "Collaborative learning across medical institutions is essential for building robust and generalisable digital pathology models. Federated learning (FL) enables collaboration without centralising data, yet its adoption is limited by high communication costs, model heterogeneity, and privacy concerns. We propose Federated Deep Feature Prompting (FedDFP), an efficient FL framework tailored for heterogeneous clinical environments. FedDFP introduces lightweight, client-specific learnable prompts applied to patch-level embeddings from whole-slide images. By sharing only these compact prompts, FedDFP reduces communication overhead by over 99.9% compared to standard FL while improving classification accuracy. Extensive experiments on TCGA-IDH, CAMELYON16 and CAMELYON17 show that FedDFP consistently outperforms standard and personalised FL baselines, achieving mean AUC gains of 0.11–0.13 over local-only training and up to 0.10 over the strongest federated methods."
+
 - title: "M3Surv: Fusing Multi-Slide and Multi-Omics for Memory-Augmented Robust Survival Prediction" 
   img: "subtopics/M3Surv.jpg" 
   url: "https://www.sciencedirect.com/science/article/pii/S1361841525003925"

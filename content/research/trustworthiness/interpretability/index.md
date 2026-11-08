@@ -4,6 +4,11 @@ weight: 10
 
 
 subprojects:
+- title: "Identifying Temporal Features within Transcoders for Time Sensitive Factual Recall"
+  img: "subtopics/temporal feature transcoder.png"
+  url: "https://aclanthology.org/2026.findings-emnlp.1442/"
+  abstract: "Large Language Models (LLMs) suffer from temporal misalignment, often due to the contradictory nature of their training corpora. Unlike prior studies that identify temporal components such as attention heads and MLP layers, we provide the first feature level map of temporal recall by isolating individual MLP features via transcoder circuit tracing. We identify three node categories (common temporal, common to the year and chrono-semantic) which interact to generate a temporal filter during factual recall. We show that these features do not follow a simple linear pipeline but represent time through a parallel and mixed syntactic-semantic interplay across layers. We additionally discover a class of higher-layer temporal components invisible to existing EAP-IG methods, establishing transcoders as a more complete lens for temporal interpretability for time sensitive factual recall. These findings present MLP components for potential targeted interventions in time-sensitive factual recall."
+
 - title: "Interpretable Image Classification via Non-parametric Part Prototype Learning" 
   img: "subtopics/Interpretable Image Classification.png" 
   url: "https://openaccess.thecvf.com/content/CVPR2025/html/Zhu_Interpretable_Image_Classification_via_Non-parametric_Part_Prototype_Learning_CVPR_2025_paper.html"
