@@ -4,6 +4,8 @@ title: "Our Projects"
 news: 
   - title: "Recent Grants and Projects (selected): "
     items: 
+        - "Yang Song, Maurice Pagnucco, Ilya Kuzovkin, Interpretable and Adaptive Robot Learning for Real-World Applications, National Industry PhD Program. Amount: $105K (2027-2030)."
+
         - "Maurice Pagnucco, Yang Song, Gerhard Lakemeyer, Contextualised Commonsense Reasoning for Human Behaviour Analysis, ARC Discovery Project (DP260100699). Amount: $621,920 (2026-2029)."
 
         - "Yang Song, Maurice Pagnucco, Generative AI Hallucination, NVIDIA Academic Grant Program, 2026. "

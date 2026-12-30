@@ -4,6 +4,8 @@ welcome_intro: Stay up to date with the latest events and achievements from our 
 
 
 news:
+  - date: "01/2027"
+    content: "After four years of serving as an Associate Editor for IEEE Transactions on Medical Imaging, Yang has been promoted to Senior Area Editor."
   - date: "11/2026"
     content: "Yang has been appointed to the ARC College of Experts, commencing in 2027."
   - date: "11/2026"
